@@ -1,0 +1,7 @@
+letters = "abcdefghijklmnopqrstuvwxyz "
+msg = input("paste the msg :")
+original_message = ""
+for letter in msg:
+    index = letters.find(letter)
+    original_message = original_message + letters[index - 3]
+print("the original:", original_message)
